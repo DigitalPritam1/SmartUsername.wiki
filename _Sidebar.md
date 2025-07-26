@@ -12,7 +12,7 @@
 ## 📎 Resources
 
 - [GitHub Repo](https://github.com/DigitalPritam1/change-username-pro)
-- [Plugin Page](https://wordpress.org/plugins/change-username-pro) *(if submitted)*
+- [Plugin Page](https://wordpress.org/plugins/change-username-pro)
 - [Author Website](https://www.digitalpritam.in)
 
 ---
