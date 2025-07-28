@@ -1,8 +1,8 @@
-# Welcome to the Change Username Pro Wiki! 👋
+# Welcome to the SmartUsername Wiki! 👋
 
-**Change Username Pro** is a lightweight and secure WordPress plugin that allows site administrators to change any user's login name directly from the admin dashboard — without needing to access the database.
+**SmartUsername** is a secure and lightweight WordPress plugin that empowers administrators to safely change any user's login username — directly from the WP dashboard, with no need for database access or custom code.
 
-This Wiki serves as the central place for:
+This Wiki is your go-to space for:
 - 🧭 Plugin roadmap
 - 📚 Technical documentation
 - 💡 How-to guides
@@ -10,7 +10,7 @@ This Wiki serves as the central place for:
 
 ---
 
-## 📌 What You’ll Find Here
+## 📌 Wiki Pages
 
 - [Getting Started](Getting-Started)
 - [How It Works](How-It-Works)
@@ -21,15 +21,23 @@ This Wiki serves as the central place for:
 
 ---
 
-## 🧠 About the Plugin
+## 🧠 Plugin Overview
 
+- **Plugin Name:** SmartUsername – Admin Username Changer
 - **Author:** [Pritam Sonone](https://pritam.org)
-- **GitHub Repo:** [DigitalPritam1/change-username-pro](https://github.com/DigitalPritam1/change-username-pro)
+- **GitHub Repository:** [DigitalPritam1/smartusername](https://github.com/DigitalPritam1/smartusername)
 - **WordPress Tested Up To:** 6.8
+- **PHP Compatibility:** 7.2+
 - **License:** GPLv2 or later
 
 ---
 
-Feel free to contribute to this wiki by improving the documentation, suggesting new features, or reporting issues.
+## 🤝 Contribute
 
-Let's build something awesome together! 🚀
+You’re welcome to contribute by:
+- Enhancing this documentation
+- Suggesting features
+- Reporting bugs
+- Submitting pull requests
+
+Let’s build a secure WordPress experience — together! 🚀
